@@ -40,6 +40,10 @@ a:hover {
     gap: 12px 28px;
 }
 
+.nav-inner--alt {
+    justify-content: center;
+}
+
 .brand {
     display: flex;
     align-items: center;
@@ -749,4 +753,63 @@ a:hover {
 .footer-copyright {
     font-size: 13px;
     color: #6b7885;
+}
+
+.footer-page {
+    background: #1d2730;
+    border-top: none;
+}
+
+/* ============ LEGAL PAGES ============ */
+
+.legal {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(40px, 7vw, 72px) clamp(20px, 4vw, 32px) clamp(56px, 9vw, 88px);
+}
+
+.legal h1 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 6vw, 44px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 10px 0 0;
+}
+
+.legal-updated {
+    font-size: 14.5px;
+    color: #6b7885;
+    margin: 10px 0 36px;
+}
+
+.legal h2 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 40px 0 12px;
+}
+
+.legal p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3d4a55;
+    margin: 0 0 14px;
+    text-wrap: pretty;
+}
+
+.legal ul {
+    margin: 0 0 14px;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.legal li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3d4a55;
 }
